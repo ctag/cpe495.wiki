@@ -56,6 +56,10 @@
 
 * [Mic](http://www.adafruit.com/products/1935) - $0.95
 
+* [Speaker](http://www.adafruit.com/products/1891) - $1.75
+
+* [3.5mm Audio Jack](http://smile.amazon.com/3-5mm-Stereo-Panel-Mount-Jack/dp/B000ML4A2Q/ref=sr_1_1?ie=UTF8&qid=1442613455&sr=8-1&keywords=3.5+audio+jack) - $5 (TODO: find better one)
+
 * [SD Card](http://smile.amazon.com/SanDisk-Adapter-SDSQUNC-032G-GN6MA-Newest-Version/dp/B010Q57T02/ref=sr_1_3?s=electronics&ie=UTF8&qid=1442605385&sr=1-3&keywords=micro+sd) - $14.99
 
 * Wireless Adapter
