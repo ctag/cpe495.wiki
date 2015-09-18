@@ -57,3 +57,7 @@
 * [Mic](http://www.adafruit.com/products/1935) - $0.95
 
 * [SD Card](http://smile.amazon.com/SanDisk-Adapter-SDSQUNC-032G-GN6MA-Newest-Version/dp/B010Q57T02/ref=sr_1_3?s=electronics&ie=UTF8&qid=1442605385&sr=1-3&keywords=micro+sd) - $14.99
+
+* Wireless Adapter
+
+* Bluetooth Adapter
