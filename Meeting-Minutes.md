@@ -10,3 +10,17 @@ Meeting began at 1:00 PM, Mike, Chris, and Trey attended, Bryant was absent.
 5.  We are creating a purchase order.  
 6.  Chris is continuing to try to contact groups who have already done relevant research. Primarily Bristol Braille.  
 7.  We are creating a wiki page for the software we are investigating  
+
+#Sunday, October 11, 2015
+Meeting Began at 3:00 PM, Mike, Chris, and Bryant attended, Trey was absent.
+##Key notes:
+1.Attire for presentation on Wednesday, October 14, 2015. 
+2.Polo shirt (tucked in), Khaki Pants, and Nice Dress shoes. 
+3.Discussed and learned basic GitHub functionality. 
+4.Report 1 and Template for presentation was created. Abstract is completed. 
+5.Split slides accordingly
+-Bero Slides 7-13
+-Bryant 14-16 and PowerPoint formatting.
+-Mike 17-18. 
+6.Assigned Trey – Progress Report 2
+Main Task: Practice our presentation on Monday.
