@@ -24,3 +24,7 @@ Contacted via website form, no response.
 ## Bristol Braille
 
 Contacted via forum, no response.
+
+## ALS Alabama
+
+Contacted ALS Association Alabama Chapter via email. Waiting on response.
