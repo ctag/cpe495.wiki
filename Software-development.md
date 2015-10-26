@@ -1,3 +1,5 @@
 Until we have a physical prototype software development will be limited to client-side applications.  
 For the braille input devices I would like to add a 3 button input to the device to enable word completion to the user. Beginning from a state of standard input the first button will audibly read the most likely word the user means to input. The other two buttons will be used to accept or decline the proposed word. If the word is declined then the next word will be read for the user. If the word is accepted the sequence is terminated and the word will be sent to the braille output for verification.  If the word is neither accepted nor declined within a predefined timeout window the sequence will terminate with no change to the input, this same action will occur if the original "start" button is pressed at any point in the sequence.  
+
+![](https://github.com/ctag/cpe495/blob/master/Software%20Wiki%20Resources/Braille%20prediction%20interface.png)
 More to add soon!
