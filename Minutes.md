@@ -1,3 +1,10 @@
+## Monday, October 26, 2015  
+Meeting began at 3:20 PM, Mike, Chris, and Bryant attended, Trey was absent.  
+### Key notes:  
+1. UCP Contacted us to present AT to us on November 5th.  
+2. Mike Presented the software development portion of the project.  
+3. Reviewed Feedback from our presentation.  
+
 ## Monday, October 19, 2015  
 Meeting began at 1:00 PM, Mike, Chris, and Trey attended, Bryant was absent.  
 ### Key notes:  
