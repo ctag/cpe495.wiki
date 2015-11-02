@@ -1,3 +1,14 @@
+## Monday, November 2, 2015  
+Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.  
+### Key notes:  
+1. Assigned sprint tasks for the week.  
+-Chris: Finalize Parts Orders/Reports and secure a Lab Computer.  
+-Mike: Create a software wiki on Git.  
+-Bryant: Begin the Interim report for the class.  
+2. Confirmed meeting on Thursday with United Cerebral Palsy TASC (1856 Keats Drive Huntsville, AL 35810) @ 4:30PM.  
+3. Discussed communications with Alabama Institute for the Deaf and Blind (AIDB).  
+4. Discussed Lab setup location. To be determined after UCP meeting.  
+
 ## Monday, October 26, 2015  
 Meeting began at 3:20 PM, Mike, Chris, and Bryant attended, Trey was absent.  
 ### Key notes:  
