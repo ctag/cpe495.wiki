@@ -20,7 +20,7 @@ Contacted via email, have response, working to secure as advisor.
 
 ## AIDB
 
-Contacted via website form, no response.
+Contacted via website form. Response via email. Need to visit their Hsv branch to discuss.
 
 ## Bristol Braille
 
