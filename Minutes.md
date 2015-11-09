@@ -2,13 +2,12 @@
 Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.  
 ### Key notes:  
 1. Assigned sprint tasks for the week.  
--Chris:   
--Mike: 
--Bryant: 
--Trey:  
-2.  
-3.   
-4.  
+-Chris: Set up environment for the MSP430. Bring the hardware into the senior design room.  
+-Mike: Continue research on software interfaces. Researching Presage as a text prediction application.  
+-Bryant: Continue with the interim report. Write out design plan for product testing. 
+2. Reviewed presentation from TASC. Confirmed development of Sliding Keyboard HID.  
+3. Determined JAWS not applicable to our device needs.  
+4. Completed Specification and Project Management Exercise.  
 
 ## Monday, November 2, 2015  
 Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.  
