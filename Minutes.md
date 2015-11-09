@@ -7,7 +7,8 @@ Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.
 -Bryant: Continue with the interim report. Write out design plan for product testing. 
 2. Reviewed presentation from TASC. Confirmed development of Sliding Keyboard HID.  
 3. Determined JAWS not applicable to our device needs.  
-4. Completed Specification and Project Management Exercise.  
+4. Begin research on creating a Google Chrome Extension for predictive text.  
+5. Completed Specification and Project Management Exercise.  
 
 ## Monday, November 2, 2015  
 Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.  
