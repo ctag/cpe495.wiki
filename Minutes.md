@@ -1,3 +1,15 @@
+## Monday, November 7, 2015  
+Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.  
+### Key notes:  
+1. Assigned sprint tasks for the week.  
+-Chris:   
+-Mike: 
+-Bryant: 
+-Trey:  
+2.  
+3.   
+4.  
+
 ## Monday, November 2, 2015  
 Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.  
 ### Key notes:  
