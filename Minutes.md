@@ -1,5 +1,11 @@
+## Wednesday, November 11, 2015
+
+Schedules conflicted, no meeting took place. Meeting minutes provided as Chris spoke with members.
+
+1. John is going to begin work on the hardware/software systems integration.
+
 ## Monday, November 9, 2015  
-Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.  
+Meeting began at 1:00PM, Mike, Chris, and Bryant attended, John was absent.  
 ### Key notes:  
 1. Assigned sprint tasks for the week.  
 -Chris: Set up environment for the MSP430. Bring the hardware into the senior design room.  
@@ -11,7 +17,7 @@ Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.
 5. Completed Specification and Project Management Exercise.  
 
 ## Monday, November 2, 2015  
-Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.  
+Meeting began at 1:00PM, Mike, Chris, and Bryant attended, John was absent.  
 ### Key notes:  
 1. Assigned sprint tasks for the week.  
 -Chris: Finalize Parts Orders/Reports and secure a Lab Computer.  
@@ -22,7 +28,7 @@ Meeting began at 1:00PM, Mike, Chris, and Bryant attended, Trey was absent.
 4. Discussed Lab setup location. To be determined after UCP meeting.  
 
 ## Monday, October 26, 2015  
-Meeting began at 3:20 PM, Mike, Chris, and Bryant attended, Trey was absent.  
+Meeting began at 3:20 PM, Mike, Chris, and Bryant attended, John was absent.  
 ### Key notes:  
 1. UCP Contacted us to present AT to us on November 5th.  
 2. Mike Presented the software development portion of the project.  
@@ -42,7 +48,7 @@ Meeting began at 1:00 PM, Mike, Chris, and Trey attended, Bryant was absent.
 7.  We are creating a wiki page for the software we are investigating  
 
 ## Sunday, October 11, 2015
-Meeting Began at 3:00 PM, Mike, Chris, and Bryant attended, Trey was absent.
+Meeting Began at 3:00 PM, Mike, Chris, and Bryant attended, John was absent.
 ### Key notes:
 1.Attire for presentation on Wednesday, October 14, 2015.   
 2.Polo shirt (tucked in), Khaki Pants, and Nice Dress shoes.   
