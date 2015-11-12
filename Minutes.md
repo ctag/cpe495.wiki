@@ -3,6 +3,7 @@
 Schedules conflicted, no meeting took place. Meeting minutes provided as Chris spoke with members.
 
 1. John is going to begin work on the hardware/software systems integration.
+2. Mike is working with Chris to tie the two sections on scheduling together.
 
 ## Monday, November 9, 2015  
 Meeting began at 1:00PM, Mike, Chris, and Bryant attended, John was absent.  
