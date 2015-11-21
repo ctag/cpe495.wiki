@@ -1,4 +1,8 @@
 
+https://en.wikipedia.org/wiki/MySpell
+
+http://kb.mozillazine.org/Dictionaries
+
 http://wiki.vinuxproject.org/
 
 
