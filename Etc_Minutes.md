@@ -1,24 +1,25 @@
 ## Monday, November 23, 2015
 
 John is absent, meeting was skewed for schedule changes in cpe495 class.
-
-* Wednesday's meeting will take place on 1pm, via Google Hangouts.
-* Previous two meeting minutes need to be retroactively uploaded.
-* Requirements document still needs affinity diagram
-* Git project has been reorganized, changes discussed.
-* Wiki is reorganized.
-* Personal sprint goals must be completed this upcoming sprint.
-* Bryant will begin setting up our interim report.
-* Chris will laser cut the prototype keyboard at ML256, email group for time.
+### Key notes:  
+1. Wednesday's meeting will take place on 1pm, via Google Hangouts.
+2. Previous two meeting minutes need to be retroactively uploaded.
+3. Requirements document still needs affinity diagram
+4. Git project has been reorganized, changes discussed.
+5. Wiki is reorganized.
+6. Personal sprint goals must be completed this upcoming sprint.
+7. Bryant will begin finalizing up our interim report.
+8. Chris will laser cut the prototype keyboard at ML256, email group for time.
 
 ## Wednesday, November 18, 2015 -- Missing
 
 ## Monday, November 16, 2015 -- Missing
+Schedules conflicted. Primary focus was to study for Architecture exam. To be adjusted...  
 
+  
 ## Wednesday, November 11, 2015
-
 Schedules conflicted, no meeting took place. Meeting minutes provided as Chris spoke with members.
-
+### Key notes:  
 1. John is going to begin work on the hardware/software systems integration.
 2. Mike is working with Chris to tie the two sections on scheduling together.
 
