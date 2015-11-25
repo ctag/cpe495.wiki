@@ -1,3 +1,13 @@
+## Wednesday, November 25, 2015
+Meeting was held on a remote conference call. Chris and Trey were absent due to work schedule.  
+### Key notes:  
+1. Top priority is for each group member to complete individual assignments for the CPE495 Course.  
+2. Chris will finish the keyboard hardware prototype cutout and begin assembling the electric components.  
+3. Bryant will continue with the interim report and formulate responses for the received presentation feedback.  
+4. Complete backlog items that have not yet been processed. 
+5. Mike and Trey will continue researching existing software.  
+6. Happy Thanksgiving!
+
 ## Monday, November 23, 2015
 
 John is absent, meeting was skewed for schedule changes in cpe495 class.
