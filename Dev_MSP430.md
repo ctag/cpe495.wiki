@@ -24,4 +24,27 @@ Download "MSP430USBDevelopersPackage_5_00_01.zip" here: http://software-dl.ti.co
 
 Page of examples: http://mykyta.info/msp430/_p_g__e_x_a_m_p_l_e__u_s_b.html
 
-Working on the traditional HID example.
+#### Setup your USBAPI toolchain
+
+Get the delopers package zip from above, and extract it somewhere. Looking through its contents you now have driverlib, examples, and USB_API.
+
+**Driverlib** appears to be a new thing since we took CPE323 with MSP430 architecture. It looks like Ti's attempt to "Arduino-ify" their MSP lineup in code (how does this connect or compare with Energia?). I'm not really a fan, but we have to use it in order for the USB API to compile, and it's BSD licensed -- which is nice.
+
+**Examples** are always nice, the important thing here is that they include makefiles! We'll be able to use them as a leaping off point to developing prototype firmware. From the keyboard example, the USB API + driverlib appears to make writing USB compatible firmware pretty straightforward.
+
+**USB_API** is the real folder we're after. Here are the source files to hook into from our firmware source and make things happen.
+
+Copy the driverlib and USB_API folders into your source path and tie them into the modified makefiles. You should now be able to compile code! Look at the mspdebug section below for instructions on flashing to the device.
+
+### mspdebug with F5529 and tilib
+
+mspdebug is my current program of choice to flash compiled .elf files to MSPs, it's a clean approach that doesn't get too weighed down like the other AUR utilities available.
+
+To use mspdebug with a G2231, use the rf2500 driver. To use with a F5529 launchpad you need the tilib driver, which takes some setup.
+
+* First -- ugh -- you need to get energia. I hate it, but haven't found another way to get the most current version of the libmsp430.so library.
+* Next, find the location of file libmsp430.so
+* Then run mspdebug like so:
+<pre>
+LD_LIBRARY_PATH=/opt/energia/hardware/tools/msp430/bin mspdebug tilib -d /dev/ttyACM0
+</pre>
