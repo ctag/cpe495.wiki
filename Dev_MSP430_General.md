@@ -1,20 +1,9 @@
 ## General Notes
 ##### *Remember: it's not magic*
 
-The most important thing to keep in mind is that this *isn't magic*. 
-I feel that the class is doing a poor job of enabling a constructive 
-view and approach of programming this microcontroller. There are a few 
-constructs which I wish to make pertinent across this git project to 
-remedy the hand-waving and lack of proper documentation we're facing, 
-the most important of which is that the 'peripheral registers' which 
-allow you to configure a port and interact with the outside world 
-are viewed as *just that* by the controller. It's a register, and I 
-hope to make this as apparent as possible in the following documentation 
-and sample code.
-
 #### Boards
 
-	TI Experimenter Board (the POS used in lab)
+	TI Experimenter Board (used in lab)
 	.----._.-----.
 	|MSP430xG461x|
 	|            |
@@ -40,13 +29,6 @@ and sample code.
 	|      P2.2 |-->LED1 (GREEN)
 	.___.-._____.
 
-#### Personal Project Ideas
- 
-* Create project which works with the ~90ms brain delay
-* Control a servo with a potentiometer
-* Create Neopixel lights for ACE's server room
-* Take over the world
-* Build an autonomous car
 
 ### General C Programming Points
 
@@ -165,8 +147,4 @@ Defaults:
 	- MSP430x4xx: Can drive LCDs, has a lot of pins usually.
 	- MSP430X: Original architecture. A part of the F2xx and F4xx lines.
 
-#### Lab devices
-
-- MSP430FG4618: Flash memory, signal processing, can drive LCDs and has many pins.
-- MSP430G2231: Unknown memory? Signal processing.
 
