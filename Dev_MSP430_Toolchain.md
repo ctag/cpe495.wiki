@@ -59,3 +59,5 @@ To use mspdebug: `mspdebug tilib -d /dev/ttyACM0`
 ## Code::Blocks
 
 To use the mspgcc-ti package with code::blocks you have to configure your project to deffer to a makefile. That's the easiest way I've found to incorporate the driverlib tools and USB API stack.
+
+[Codeblocks makefile instructions](http://wiki.codeblocks.org/index.php/Code::Blocks_and_Makefiles)
