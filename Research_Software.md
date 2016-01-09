@@ -1,7 +1,9 @@
-# General Testing 
+# General Testing
 http://webaim.org/techniques/keyboard/  
 http://webaim.org/resources/evalquickref/  
-http://www-archive.mozilla.org/quality/browser/front-end/testcases/keyboard-nav/tabbing.html
+http://www-archive.mozilla.org/quality/browser/front-end/testcases/keyboard-nav/tabbing.html  
+## Web Content Accessibility Guidelines  
+http://www.w3.org/TR/WCAG20/#keybrd-interfacedef  
 
 
 #Program  
