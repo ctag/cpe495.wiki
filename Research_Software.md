@@ -1,4 +1,9 @@
+# General Testing 
+http://webaim.org/techniques/keyboard/  
+http://webaim.org/resources/evalquickref/
 
+
+#Program  
 https://en.wikipedia.org/wiki/MySpell
 
 http://kb.mozillazine.org/Dictionaries
