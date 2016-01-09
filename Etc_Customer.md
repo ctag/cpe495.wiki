@@ -10,6 +10,8 @@
 
 Contacted via email, have response, working to secure as customer.
 
+AT presentation on November 5th with Kate Moseley. Received feedback on design ideas.
+
 ## NFB
 
 Contacted via website form. No response
