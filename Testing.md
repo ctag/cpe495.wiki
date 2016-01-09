@@ -9,8 +9,10 @@ Possible uses of the software include testing faulty keyboards, batch mode testi
 # References  
 ##Hardware  
 https://www.passmark.com/products/keytest.htm  
+### Alternative  
+https://elitekeyboards.com/switchhitter.php  
 ##Web Content Accessibility Guidelines and Testing  
 http://webaim.org/techniques/keyboard/  
 http://webaim.org/resources/evalquickref/  
 http://www-archive.mozilla.org/quality/browser/front-end/testcases/keyboard-nav/tabbing.html  
-http://www.w3.org/TR/WCAG20/#keybrd-interfacedef  
+http://www.w3.org/TR/WCAG20/
