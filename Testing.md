@@ -13,3 +13,4 @@ https://www.passmark.com/products/keytest.htm
 http://webaim.org/techniques/keyboard/  
 http://webaim.org/resources/evalquickref/  
 http://www-archive.mozilla.org/quality/browser/front-end/testcases/keyboard-nav/tabbing.html  
+http://www.w3.org/TR/WCAG20/#keybrd-interfacedef  
