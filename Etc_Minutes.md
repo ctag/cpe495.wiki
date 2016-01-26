@@ -1,3 +1,11 @@
+## Tuesday, January 26, 2016
+Meeting was held in the senior design lab. 
+### Key notes:  
+1. John and Bryant are spearheading the creation of their honors project.
+2. Meetings are moved from Mondays to Tuesdays at 4:30pm.
+3. We are prepared to host our meeting with professor Wells today... Though we're not sure when that meeting is scheduled for.
+4. Chris is laser cutting the new keyboard parts tonight.
+
 ## Wednesday, November 25, 2015
 Meeting was held on a remote conference call. Chris and Trey were absent due to work schedule.  
 ### Key notes:  
