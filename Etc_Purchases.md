@@ -18,4 +18,11 @@ PCB proto board | 1 | $3.57
 Breadboard | 1 | $3.58
 Cherry Mx switches | 24 | $26.74
 
-Sum total: $128.22
+
+### February 2015
+
+Item | Quantity | Sum Cost
+---- | -------- | ----
+herry Mx switches | 50 | $30
+
+Sum total: $158.22
