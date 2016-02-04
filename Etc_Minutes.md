@@ -1,3 +1,16 @@
+## Tuesday, February 2, 2016
+Meeting was held in the senior design lab via Google Hangouts due to inclement weather.
+### Key notes:  
+1. Sub task breakdown:
+    * Topical presentation - Chris and anyone else willing.
+    * Website - Mike
+    * Bulletin Board - Bryant
+    * Honors coordination - John
+    * Final Binder - Bryant
+    * Video - Chris and someone else
+2. Topical presentation is on the 11th.
+3. Website is due the 12th.
+
 ## Tuesday, January 26, 2016
 Meeting was held in the senior design lab. 
 ### Key notes:  
