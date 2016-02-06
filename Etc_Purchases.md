@@ -31,4 +31,5 @@ Breadboard | 1 | $3.58
 Cherry Mx switches | 24 | $26.74
 
 
-Sum total: $158.22
+Total Cost YTD: $287.52  
+Bero expenses: $287.52
