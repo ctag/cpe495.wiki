@@ -1,3 +1,15 @@
+### February 2016
+
+Item | Quantity | Sum Cost
+---- | -------- | ----
+Cherry Mx switches | 50 | $30
+
+Item | Quantity | Sum Cost
+---- | -------- | ----
+4x8' 1/8" Acrylic Sheet | 1 | $132.32
+2x4' 3mm Plywood | 2 | $12
+
+
 ### November 2015
 
 Item | Quantity | Sum Cost
@@ -18,11 +30,5 @@ PCB proto board | 1 | $3.57
 Breadboard | 1 | $3.58
 Cherry Mx switches | 24 | $26.74
 
-
-### February 2016
-
-Item | Quantity | Sum Cost
----- | -------- | ----
-herry Mx switches | 50 | $30
 
 Sum total: $158.22
