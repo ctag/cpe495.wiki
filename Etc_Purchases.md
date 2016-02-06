@@ -30,10 +30,16 @@ PCB proto board | 1 | $3.57
 Breadboard | 1 | $3.58
 Cherry Mx switches | 24 | $26.74
 
+---
 
-Total Cost YTD: $287.52  
-  
-Baldwin expenses: $0.00  
-Bero expenses: $287.52  
-Gould expenses: $0.00   
-Johnson expenses: $0.00  
+**Total Cost FYTD: $287.52**  
+**Cost Per person: $71.88**
+
+Name | Payment | Balance
+---  | ------: | -------:
+Baldwin| $0.00 | $71.88  
+Bero | $287.52 |-$215.64  
+Gould |  $0.00 | $71.88   
+Johnson | $0.00| $71.88
+
+Make all payments towards Bero to reimburse him :)  
