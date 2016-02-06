@@ -32,4 +32,8 @@ Cherry Mx switches | 24 | $26.74
 
 
 Total Cost YTD: $287.52  
-Bero expenses: $287.52
+  
+Baldwin expenses: $0.00  
+Bero expenses: $287.52  
+Gould expenses: $0.00   
+Johnson expenses: $0.00  
