@@ -3,6 +3,7 @@
 Item | Quantity | Sum Cost
 ---- | -------- | ----
 Cherry Mx switches | 50 | $30
+Assorted Bolts | >100 | $44.44
 
 Item | Quantity | Sum Cost
 ---- | -------- | ----
@@ -32,13 +33,15 @@ Cherry Mx switches | 24 | $26.74
 
 ---
 
-**Total Cost FYTD: $287.52**  
-**Cost Per person: $71.88**
+**Total Cost FYTD: $331.96**  
+**Cost Per person: $82.99**
+
+    We really shouldn't worry about this until the class is over. -Bero
 
 Name | Payment | Balance
 ---  | ------: | -------:
 Baldwin| $0.00 | $71.88  
-Bero | $287.52 |-$215.64  
+Bero | $331.96 |-$260.08  
 Gould |  $0.00 | $71.88   
 Johnson | $0.00| $71.88
 
