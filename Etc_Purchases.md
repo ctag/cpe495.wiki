@@ -4,6 +4,7 @@ Item | Quantity | Sum Cost
 ---- | -------- | ----
 Cherry Mx switches | 50 | $30
 Assorted Bolts | >100 | $44.44
+JST Connectors | 200 | $13.98
 
 Item | Quantity | Sum Cost
 ---- | -------- | ----
@@ -33,16 +34,7 @@ Cherry Mx switches | 24 | $26.74
 
 ---
 
-**Total Cost FYTD: $331.96**  
+**Total Cost FYTD: $345.94**  
 **Cost Per person: $82.99**
 
-    We really shouldn't worry about this until the class is over. -Bero
-
-Name | Payment | Balance
----  | ------: | -------:
-Baldwin| $0.00 | $71.88  
-Bero | $331.96 |-$260.08  
-Gould |  $0.00 | $71.88   
-Johnson | $0.00| $71.88
-
-Make all payments towards Bero to reimburse him :)  
+    We really shouldn't worry about dividing costs until the class is over. -Bero
