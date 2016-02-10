@@ -1,3 +1,11 @@
+## Tuesday, February 9, 2016
+Meeting was held in the senior design lab.
+
+### Key notes:  
+1. Bad issues with laser cutter. Working on that in following sprint.
+2. Next keyboard will use commodity hardware from a local home improvement store.
+3. Reviewed state of QT program with Mike.
+
 ## Tuesday, February 2, 2016
 Meeting was held in the senior design lab via Google Hangouts due to inclement weather.
 ### Key notes:  
