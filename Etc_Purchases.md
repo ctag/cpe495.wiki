@@ -2,6 +2,12 @@
 
 Item | Quantity | Sum Cost
 ---- | -------- | ----
+3" PVC Cap | 1 | $3.98
+4" PVC Cap | 1 | $7.95
+Doorstop, Spring | 3 | $5.91
+
+Item | Quantity | Sum Cost
+---- | -------- | ----
 Cherry Mx switches | 50 | $30
 Assorted Bolts | >100 | $44.44
 JST Connectors | 200 | $13.98
@@ -34,7 +40,7 @@ Cherry Mx switches | 24 | $26.74
 
 ---
 
-**Total Cost FYTD: $345.94**  
-**Cost Per person: $82.99**
+**Total Cost FYTD: $363.78**  
+**Cost Per person: $90.95**
 
     We really shouldn't worry about dividing costs until the class is over. -Bero
