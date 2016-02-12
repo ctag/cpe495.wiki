@@ -1,4 +1,4 @@
-### February 2016 - 
+### February 2016
 
 Item | Quantity | Sum Cost
 ---- | --------: | ----:
