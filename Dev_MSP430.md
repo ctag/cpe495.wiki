@@ -36,15 +36,34 @@ Get the delopers package zip from above, and extract it somewhere. Looking throu
 
 Copy the driverlib and USB_API folders into your source path and tie them into the modified makefiles. You should now be able to compile code! Look at the mspdebug section below for instructions on flashing to the device.
 
-### mspdebug with F5529 and tilib
+### mspdebug
+With F5529 and tilib.
 
-mspdebug is my current program of choice to flash compiled .elf files to MSPs, it's a clean approach that doesn't get too weighed down like the other AUR utilities available.
+mspdebug is my current program of choice to flash compiled binaries to MSP430s, it's a clean approach that doesn't get too weighed down like the other AUR utilities available.
 
-To use mspdebug with a G2231, use the rf2500 driver. To use with a F5529 launchpad you need the tilib driver, which takes some setup.
+To use mspdebug with a G2231, use the `rf2500` driver. To use with a F5529 launchpad you need the `tilib` driver, which takes some setup.
 
-* First -- ugh -- you need to get energia. I hate it, but haven't found another way to get the most current version of the libmsp430.so library.
-* Next, find the location of file libmsp430.so
+In either of the following cases, you can replace the LD_LIBRARY_PATH export with a line in `~/.mspdebug`, which is run like any `~/.bashrc` script except only when mspdebug launches.
+
+#### with mspds
+
+We are package maintainers of the [mspds AUR package](https://aur.archlinux.org/packages/mspds/). It's a very simple package which just fetches and installs `libmsp430.so` to your `/usr/lib/` directory.
+
+* Install `mspds`
+* Run mspdebug like so:
+<pre>
+LD_LIBRARY_PATH=/usr/lib; mspdebug tilib
+</pre>
+
+If mspdebug crashes with a segfault and/or you have trouble flashing new firmware to the launchpad, then use the energia library temporarily along with sudo/root. Once the firmware is re-flashed, you can pivot back to this library.
+
+#### with energia
+
+Energia is not my favourite. But it does provide the libmsp430.so library that mspdebug needs.
+
+* First -- ugh -- you need to get energia. I install from the AUR.
+* Next, find the location of file libmsp430.so (/opt/energia/hardware/tools/msp430/bin/)
 * Then run mspdebug like so:
 <pre>
-LD_LIBRARY_PATH=/opt/energia/hardware/tools/msp430/bin mspdebug tilib -d /dev/ttyACM0
+LD_LIBRARY_PATH=/opt/energia/hardware/tools/msp430/bin; mspdebug tilib -d /dev/ttyACM0
 </pre>
