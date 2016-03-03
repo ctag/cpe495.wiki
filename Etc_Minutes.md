@@ -1,3 +1,15 @@
+## Friday, February 12, 2016
+Meeting with TASC
+
+### Key notes: 
+1. Reviewed keyboard prototype.
+- Lower actuation force
+- Smaller movements
+- Want cap movement to be solid but light.
+- Wrist support?
+2. We reviewed gross vs fine motor functions
+3. We need to get Kate a bulk 3.5mm jack supplier.
+
 ## Tuesday, February 9, 2016
 Meeting was held in the senior design lab.
 
