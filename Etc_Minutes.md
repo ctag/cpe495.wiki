@@ -1,3 +1,15 @@
+## Friday, March 4, 2016
+Meeting with TASC
+
+### Key notes: 
+1. Investigate bluetooth support
+2. Pivot to hexagon with up-down switches (not left-right)
+3. Investigate possible adoption by school systems
+ - Look into connection between school use and employer transition.
+4. Investigate suction cups or silicon mat for keyboard base.
+5. Separate paddles by 1"
+6. Next meeting on 14, March 4:30pm
+
 ## Friday, February 12, 2016
 Meeting with TASC
 
