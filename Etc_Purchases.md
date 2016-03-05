@@ -1,3 +1,10 @@
+### March 2016
+
+Item | Quantity | Sum Cost
+---- | --------: | ----:
+Assorted HomeDepot Hardware | X | $49.55
+Subtotal $49.55
+
 ### February 2016
 
 Item | Quantity | Sum Cost
@@ -42,7 +49,7 @@ Cherry Mx switches | 24 | $26.74
 Subtotal $93.72
 
 ---
-**Total Cost FYTD: $381.62**  
+**Total Cost FYTD: $431.17**  
 **Cost Per person: $95.41**
 
 Name | Payment | Balance
