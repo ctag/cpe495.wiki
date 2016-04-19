@@ -1,3 +1,11 @@
+### April 2016
+
+Item | Quantity | Sum Cost
+---- | --------: | ----:
+Printed Poster | 1 | $39.24
+Poster Frames | 2 | $20.78
+Subtotal $39.24
+
 ### March 2016
 
 Item | Quantity | Sum Cost
@@ -57,4 +65,4 @@ Name | Payment | Balance
 Baldwin| $0.00 | $95.41 
 Bero | $345.94 |-$250.54  
 Gould |  $0.00 | $95.41 
-Johnson | $35.68 | $59.73
+Johnson | $96.70 | $59.73
