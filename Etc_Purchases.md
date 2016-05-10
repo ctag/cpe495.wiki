@@ -63,6 +63,6 @@ Subtotal $93.72
 Name | Payment | Balance
 ---  | ------: | -------:
 Baldwin| $0.00 | $122.80
-Bero | $334.47 |-$211.67  
+Bero | $395.47 |-$272.67 
 Gould |  $0.00 | $122.80
-Johnson | $156.72 | -$33.93
+Johnson | $95.72 | $27.10
